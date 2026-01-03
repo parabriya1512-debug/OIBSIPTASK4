@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sign In</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="box" id="loginBox">
+    <h2>Sign In</h2>
+
+    <input type="text" id="loginUser" placeholder="Username or Email">
+    <input type="password" id="loginPass" placeholder="Password">
+
+    <button onclick="login()">Sign In</button>
+
+    <a href="register.html">Create an account</a>
+</div>
+
+<div class="box hidden" id="dashboard">
+    <h2>Dashboard</h2>
+    <p class="dashboard-text" id="welcome"></p>
+    <button onclick="logout()">Logout</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

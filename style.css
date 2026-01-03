@@ -1,0 +1,89 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(120deg, #89f7fe, #c77dff);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Card */
+.box {
+    background: #ffffff;
+    width: 360px;
+    padding: 40px 30px;
+    border-radius: 20px;
+    box-shadow: 0 25px 50px rgba(0,0,0,0.25);
+    text-align: center;
+}
+
+/* Title */
+h2 {
+    color: #4b2b7f;
+    margin-bottom: 25px;
+    font-weight: 600;
+}
+
+/* Inputs */
+input {
+    width: 100%;
+    padding: 14px 16px;
+    margin-bottom: 18px;
+    border-radius: 30px;
+    border: none;
+    background: #f1f3f6;
+    font-size: 14px;
+}
+
+input:focus {
+    outline: none;
+    background: #e8ebf1;
+}
+
+/* Button */
+button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(135deg, #9b5de5, #5f27cd);
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 10px 20px rgba(95,39,205,0.4);
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+/* Links */
+a {
+    display: block;
+    margin-top: 18px;
+    color: #666;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Dashboard */
+.dashboard-text {
+    margin-bottom: 25px;
+    font-size: 16px;
+    color: #444;
+}
+
+.hidden {
+    display: none;
+}
